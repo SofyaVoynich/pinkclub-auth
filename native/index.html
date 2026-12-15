@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign in</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <a class="logo" href="index.html"
+           aria-label="Home">
+            <svg viewBox="0 0 80 80"
+                 width="40" height="40"
+                 aria-hidden="true">
+
+                <g fill="#edb8d0">
+                    <ellipse cx="40" cy="23" rx="12" ry="19"/>
+                    <ellipse cx="40" cy="23" rx="12" ry="19"
+                             transform="rotate(120 40 40)"/>
+                    <ellipse cx="40" cy="23" rx="12" ry="19"
+                             transform="rotate(240 40 40)"/>
+                </g>
+
+                <g fill="#bcd4ef">
+                    <ellipse cx="40" cy="23" rx="12" ry="19"
+                             transform="rotate(60 40 40)"/>
+                    <ellipse cx="40" cy="23" rx="12" ry="19"
+                             transform="rotate(180 40 40)"/>
+                    <ellipse cx="40" cy="23" rx="12" ry="19"
+                             transform="rotate(300 40 40)"/>
+                </g>
+
+                <circle cx="40" cy="40" r="10" fill="#fff2d7"/>
+
+            </svg>
+        </a>
+
+        <button id="theme-button"
+                class="theme-button"
+                type="button"
+                aria-label="Toggle dark mode"
+                aria-pressed="false">
+            ☾
+        </button>
+
+    </header>
+
+    <!-- Main content -->
+    <main class="main">
+
+        <section class="login-card"
+                 id="login-card"
+                 aria-labelledby="login-title">
+
+            <div class="flower" aria-hidden="true">✿</div>
+
+            <h1 id="login-title">Welcome</h1>
+
+            <p class="description">
+                Sign in to your account
+            </p>
+
+            <!-- Social login -->
+            <div class="social-buttons">
+
+                <button type="button"
+                        class="social-button"
+                        data-provider="Google">
+                    Google
+                </button>
+
+                <button type="button"
+                        class="social-button"
+                        data-provider="GitHub">
+                    GitHub
+                </button>
+
+            </div>
+
+            <div class="separator">
+                <span>or continue with email</span>
+            </div>
+
+            <!-- Login form -->
+            <form id="login-form" novalidate>
+
+                <div class="form-group">
+
+                    <label for="email">Email</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="name@example.com"
+                           autocomplete="email"
+                           aria-describedby="email-error"
+                           required>
+
+                    <small id="email-error"
+                           class="error"
+                           aria-live="polite"></small>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="password">Password</label>
+
+                    <div class="password-wrapper">
+
+                        <input type="password"
+                               id="password"
+                               name="password"
+                               placeholder="Enter your password"
+                               autocomplete="current-password"
+                               minlength="8"
+                               aria-describedby="password-error"
+                               required>
+
+                        <button type="button"
+                                id="toggle-password"
+                                class="toggle-password"
+                                aria-label="Show password"
+                                aria-pressed="false">
+                            <svg width="20" height="20"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="1.5"
+                                 aria-hidden="true">
+                                <path d="M2 12s3.5-7 10-7
+                                         10 7 10 7-3.5 7-10 7
+                                         S2 12 2 12Z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </button>
+
+                    </div>
+
+                    <small id="password-error"
+                           class="error"
+                           aria-live="polite"></small>
+
+                </div>
+
+                <div class="form-options">
+
+                    <label class="remember">
+
+                        <input type="checkbox"
+                               id="remember"
+                               name="remember">
+
+                        Remember me
+
+                    </label>
+
+                    <button type="button"
+                            id="forgot-password"
+                            class="text-button">
+                        Forgot password?
+                    </button>
+
+                </div>
+
+                <button type="submit"
+                        id="login-button"
+                        class="login-button">
+                    Sign in
+                </button>
+
+                <p id="message"
+                   class="message"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+        <!-- User dashboard -->
+        <section class="login-card dashboard"
+                 id="dashboard"
+                 aria-labelledby="dashboard-title"
+                 hidden>
+
+            <div class="flower" aria-hidden="true">✿</div>
+
+            <h1 id="dashboard-title">My account</h1>
+
+            <p class="description">
+                You have successfully signed in.
+            </p>
+
+            <p id="user-email"></p>
+
+            <button type="button"
+                    id="logout-button"
+                    class="login-button">
+                Sign out
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <button type="button"
+                id="privacy-button"
+                class="text-button">
+            Privacy Policy
+        </button>
+
+        <span aria-hidden="true">·</span>
+
+        <button type="button"
+                id="terms-button"
+                class="text-button">
+            Terms of Service
+        </button>
+
+    </footer>
+
+    <div id="confetti" aria-hidden="true"></div>
+
+</body>
+</html>
