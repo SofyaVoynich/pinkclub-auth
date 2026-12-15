@@ -593,3 +593,8 @@ body.dark {
         transition: none !important;
     }
 }
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
